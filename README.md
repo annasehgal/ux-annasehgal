@@ -7,6 +7,5 @@ Hi, I am Anna Sehgal, currently a Senior at California State University, Chico. 
 You can connect with me on LinkedIn here: [LinkedIn](https://www.linkedin.com/in/annasehgal/)
 
 # UX Journal 1
-[j01](journals/Spotifylibrary-Journal1.md)
-
-[j02](journals/Spotifylibrary-Journal2.md)
+1. [j01](journals/Spotifylibrary-Journal1.md)
+2. [j02](journals/Spotifylibrary-Journal2.md)
